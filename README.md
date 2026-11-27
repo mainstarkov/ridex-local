@@ -32,3 +32,13 @@ $ErrorActionPreference='Stop'; $d=Join-Path ([Environment]::GetFolderPath('Local
 Корзина и избранное сохраняются в браузере; заказы демонстрационные.
 HTTP не шифруется: используй доверенную сеть и учебные пароли.
 Для публикации в интернете требуется отдельная подготовка.
+
+## Демо и адрес запуска
+
+[Открыть GitHub Pages](https://mainstarkov.github.io/ridex-local/).
+
+Откройте http://localhost:8765.
+
+```sh
+python server.py
+```
