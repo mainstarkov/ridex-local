@@ -1,5 +1,7 @@
 # RideX — локальный магазин велосипедов
 
+**[Попробовать демо](https://mainstarkov.github.io/portfolio/play/?project=ridex-local)**
+
 Локальная демоверсия магазина велосипедов с каталогом, аккаунтами и профилями. Может работать в домашней сети.
 
 [Открыть демо](https://mainstarkov.github.io/ridex-local/)
